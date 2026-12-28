@@ -1,0 +1,4 @@
+failure_probability,repair_assignment_probability,trials,repairs_assigned,simulator_latent_untreated_failures,observed_failures_after_repair,simulator_known_prevented_failures,prevented_per_repair,seed
+0.05,0.25,50000,12582,2443,1832,611,0.048561,20261229
+0.2,0.5,50000,24904,9855,4970,4885,0.196153,20261229
+0.5,0.5,50000,25153,25066,12483,12583,0.500258,20261229

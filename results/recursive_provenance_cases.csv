@@ -1,0 +1,5 @@
+case,same_episode,reasoning_inherited,independent_check,classification
+independent_verifier,False,False,True,independent evidence channel
+self_note_rechecked,True,True,False,"self-consistency, not independent verification"
+second_agent_given_conclusion_only,False,True,False,"computationally separate, informationally dependent"
+fresh_agent_given_problem_only,False,False,True,candidate independent replication; verify disclosure history

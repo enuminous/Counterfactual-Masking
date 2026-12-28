@@ -1,0 +1,5 @@
+scenario,trials,warnings,untreated_failures,paired_hits,aggregate_hit_lower,aggregate_hit_upper,aggregate_identifies_hits,precision,recall,seed
+positive_association,20000,16131,16131,16131,12262,16131,False,1.0,1.0,20261228
+independent,20000,10075,10108,5050,183,10075,False,0.501241,0.499604,20261228
+negative_association,20000,4057,15943,0,0,4057,False,0.0,0.0,20261228
+rare_event,20000,1964,2043,217,0,1964,False,0.110489,0.106216,20261228

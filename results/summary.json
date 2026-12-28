@@ -1,0 +1,161 @@
+{
+  "benchmark": "COUNTERFACTUAL-MASKING-001",
+  "seed": 20261228,
+  "exact_overlap_exhaustive": {
+    "max_n": 10,
+    "labelled_warning_failure_pairs": 1398101,
+    "marginal_cases": 506,
+    "uniquely_identified_cases": 221,
+    "status": "PASS"
+  },
+  "two_pump_actions": [
+    {
+      "action": "repair_none",
+      "running_if_Peach_fails": 1,
+      "running_if_Plum_fails": 1,
+      "identifies_history_from_total": false
+    },
+    {
+      "action": "repair_Peach",
+      "running_if_Peach_fails": 2,
+      "running_if_Plum_fails": 1,
+      "identifies_history_from_total": true
+    },
+    {
+      "action": "repair_Plum",
+      "running_if_Peach_fails": 1,
+      "running_if_Plum_fails": 2,
+      "identifies_history_from_total": true
+    },
+    {
+      "action": "repair_both",
+      "running_if_Peach_fails": 2,
+      "running_if_Plum_fails": 2,
+      "identifies_history_from_total": false
+    }
+  ],
+  "spare_information_sweep_rows": 276,
+  "iterative_noisy_batch": [
+    {
+      "scenario": "positive_association",
+      "trials": 20000,
+      "warnings": 16131,
+      "untreated_failures": 16131,
+      "paired_hits": 16131,
+      "aggregate_hit_lower": 12262,
+      "aggregate_hit_upper": 16131,
+      "aggregate_identifies_hits": false,
+      "precision": 1.0,
+      "recall": 1.0,
+      "seed": 20261228
+    },
+    {
+      "scenario": "independent",
+      "trials": 20000,
+      "warnings": 10075,
+      "untreated_failures": 10108,
+      "paired_hits": 5050,
+      "aggregate_hit_lower": 183,
+      "aggregate_hit_upper": 10075,
+      "aggregate_identifies_hits": false,
+      "precision": 0.501241,
+      "recall": 0.499604,
+      "seed": 20261228
+    },
+    {
+      "scenario": "negative_association",
+      "trials": 20000,
+      "warnings": 4057,
+      "untreated_failures": 15943,
+      "paired_hits": 0,
+      "aggregate_hit_lower": 0,
+      "aggregate_hit_upper": 4057,
+      "aggregate_identifies_hits": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "seed": 20261228
+    },
+    {
+      "scenario": "rare_event",
+      "trials": 20000,
+      "warnings": 1964,
+      "untreated_failures": 2043,
+      "paired_hits": 217,
+      "aggregate_hit_lower": 0,
+      "aggregate_hit_upper": 1964,
+      "aggregate_identifies_hits": false,
+      "precision": 0.110489,
+      "recall": 0.106216,
+      "seed": 20261228
+    }
+  ],
+  "randomized_intervention_batch": [
+    {
+      "failure_probability": 0.05,
+      "repair_assignment_probability": 0.25,
+      "trials": 50000,
+      "repairs_assigned": 12582,
+      "simulator_latent_untreated_failures": 2443,
+      "observed_failures_after_repair": 1832,
+      "simulator_known_prevented_failures": 611,
+      "prevented_per_repair": 0.048561,
+      "seed": 20261229
+    },
+    {
+      "failure_probability": 0.2,
+      "repair_assignment_probability": 0.5,
+      "trials": 50000,
+      "repairs_assigned": 24904,
+      "simulator_latent_untreated_failures": 9855,
+      "observed_failures_after_repair": 4970,
+      "simulator_known_prevented_failures": 4885,
+      "prevented_per_repair": 0.196153,
+      "seed": 20261229
+    },
+    {
+      "failure_probability": 0.5,
+      "repair_assignment_probability": 0.5,
+      "trials": 50000,
+      "repairs_assigned": 25153,
+      "simulator_latent_untreated_failures": 25066,
+      "observed_failures_after_repair": 12483,
+      "simulator_known_prevented_failures": 12583,
+      "prevented_per_repair": 0.500258,
+      "seed": 20261229
+    }
+  ],
+  "recursive_provenance": [
+    {
+      "case": "independent_verifier",
+      "same_episode": false,
+      "reasoning_inherited": false,
+      "independent_check": true,
+      "classification": "independent evidence channel"
+    },
+    {
+      "case": "self_note_rechecked",
+      "same_episode": true,
+      "reasoning_inherited": true,
+      "independent_check": false,
+      "classification": "self-consistency, not independent verification"
+    },
+    {
+      "case": "second_agent_given_conclusion_only",
+      "same_episode": false,
+      "reasoning_inherited": true,
+      "independent_check": false,
+      "classification": "computationally separate, informationally dependent"
+    },
+    {
+      "case": "fresh_agent_given_problem_only",
+      "same_episode": false,
+      "reasoning_inherited": false,
+      "independent_check": true,
+      "classification": "candidate independent replication; verify disclosure history"
+    }
+  ],
+  "recursive_scaling_grid_rows": 214,
+  "sequential_trace_rows": 500,
+  "first_descriptive_ci_exclusion_batch": 100,
+  "interpretation": "Synthetic mathematical/simulation results only; no empirical ranking of real monitors."
+}

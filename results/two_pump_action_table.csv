@@ -1,0 +1,5 @@
+action,running_if_Peach_fails,running_if_Plum_fails,identifies_history_from_total
+repair_none,1,1,False
+repair_Peach,2,1,True
+repair_Plum,1,2,True
+repair_both,2,2,False
